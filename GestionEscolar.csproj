@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>GestionEscolar</AssemblyName>
+    <RootNamespace>GestionEscolar</RootNamespace>
+    <Nullable>disable</Nullable>
+    <ApplicationIcon />
+    <StartupObject>GestionEscolar.Program</StartupObject>
+  </PropertyGroup>
+
+</Project>
